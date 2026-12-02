@@ -33,11 +33,17 @@ far. No clock, no environment, no randomness, no network, no files.
   instructs (byte-identical copy of the kit SDK).
 - `.makefun/owner.json` — payout wallet.
 
-## Local grade
+## Local grade (grade-local, dev window — the authority)
 
 ```sh
 node <kit>/cli/makefun.mjs grade-local --kit <kit> --bot . --driver process
 ```
+
+Verified 2 Des 2026 ~11:40 WIB: **net PnL +$8.96** (return +0.90%,
+90% interval −$0.91 .. +$19.69), **23 trades** over 4 symbols, win rate
+33.3%, max drawdown 1.54%, fees $6.57 (at 2× fees still +$2.43).
+Guardrails met (trades ok, symbols ok, drawdown ok) — passes the dev gate
+(PnL > $0) with margin and meets the 20-trade race bar on the dev window.
 
 ## References
 
