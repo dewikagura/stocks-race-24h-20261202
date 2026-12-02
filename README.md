@@ -12,15 +12,15 @@ tranches across four symbols instead of a single 2-trade ride.
 
 Per symbol, on 1-minute closes of NVDAX / QQQX / SPYX / TSLAX:
 
-- Slow trend: EMA(60) vs EMA(240). Entries only when the slow trend is up,
-  or on a V-shaped dip-recovery (≥ 0.8% below the 240-bar high, short-term
-  momentum turning up).
+- Slow trend: EMA(45) vs EMA(180). Entries only on a recovery — price has
+  bounced >= 50 bps off its 180-bar low and is turning up (close above
+  EMA(15), rising).
 - Entry: 25% of equity. Pyramid a second 25% tranche on a new 120-bar high
   while the trend holds (50% position cap).
-- Exits: sell half at +2% vs average cost; trailing stop at
-  max(120 bps, 2× ATR(60)) below the peak since entry; sell all when the
-  slow trend breaks down. 45-bar cooldown after a full exit.
-- Nothing trades in the first 240 bars (EMAs need history) or on the last
+- Exits: sell half at +5% vs average cost; trailing stop at
+  max(300 bps, 2× ATR(60)) below the peak since entry; sell all after 30
+  straight bars of downtrend. 60-bar cooldown after a full exit.
+- Nothing trades in the first 180 bars (EMAs need history) or on the last
   batch.
 
 Fully deterministic: every decision is a pure function of the bars seen so
